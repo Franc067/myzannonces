@@ -1,0 +1,58 @@
+# Go
+backend/petites-annonces-backend
+backend/dist/
+backend/bin/
+backend/.env
+backend/.env.local
+backend/.env*.local
+backend/*.log
+backend/uploads/
+backend/temp/
+
+# Node/Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env*.local
+frontend/*.log
+frontend/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.orig
+
+# Environment
+.env
+.env.mock
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OSX
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Podman/Docker
+.podman/
+docker-compose.override.yml
+
+# Misc
+*.pem
+*.key
+*.crt
+temp/
+cache/
