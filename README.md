@@ -15,7 +15,7 @@ Site de petites annonces avec recherche géolocalisée, filtrage avancé, et ges
 ## 📋 Structure
 
 ```
-petites-annonces/
+myzannonces/
 ├── backend/           # API Go
 ├── frontend/          # Application React
 ├── kubernetes/        # Manifests K8s

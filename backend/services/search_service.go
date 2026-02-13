@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/taarifr5/petites-annonces/models"
+	"github.com/Franc067/myzannonces/models"
 	"gorm.io/gorm"
 )
 

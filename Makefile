@@ -43,7 +43,7 @@ test-backend: ## ✅ Lance les tests Go
 
 # Build
 build-backend: ## 🏗️  Compile le backend
-	cd backend && CGO_ENABLED=1 go build -o ../bin/petites-annonces-backend
+	cd backend && CGO_ENABLED=1 go build -o ../bin/myzannonces-backend
 
 build-frontend: ## 🏗️  Compile le frontend
 	cd frontend && npm run build
@@ -54,7 +54,7 @@ build-all: build-backend build-frontend ## 🏗️  Compile tout
 clean: ## 🧹 Supprime les fichiers générés
 	rm -rf bin/
 	rm -rf frontend/dist/
-	rm -rf backend/petites-annonces-backend
+	rm -rf backend/myzannonces-backend
 	podman-compose down -v
 
 # Helpful Info

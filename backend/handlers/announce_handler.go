@@ -6,9 +6,9 @@ import (
 	"strconv"
 
 	"github.com/gin-gonic/gin"
-	"github.com/taarifr5/petites-annonces/middleware"
-	"github.com/taarifr5/petites-annonces/models"
-	"github.com/taarifr5/petites-annonces/services"
+	"github.com/Franc067/myzannonces/middleware"
+	"github.com/Franc067/myzannonces/models"
+	"github.com/Franc067/myzannonces/services"
 )
 
 type AnnounceHandler struct {

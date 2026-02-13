@@ -6,8 +6,8 @@ import (
 	"strconv"
 
 	"github.com/gin-gonic/gin"
-	"github.com/taarifr5/petites-annonces/models"
-	"github.com/taarifr5/petites-annonces/services"
+	"github.com/Franc067/myzannonces/models"
+	"github.com/Franc067/myzannonces/services"
 )
 
 type SearchHandler struct {

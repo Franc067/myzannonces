@@ -7,10 +7,10 @@ import (
 	"os"
 	"time"
 
+	"github.com/Franc067/myzannonces/models"
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
 	"github.com/redis/go-redis/v9"
-	"github.com/taarifr5/petites-annonces/models"
 	"golang.org/x/crypto/bcrypt"
 	"gorm.io/gorm"
 )

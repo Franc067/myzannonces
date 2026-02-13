@@ -12,10 +12,10 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/joho/godotenv"
-	"github.com/taarifr5/petites-annonces/handlers"
-	"github.com/taarifr5/petites-annonces/middleware"
-	"github.com/taarifr5/petites-annonces/mocks"
-	"github.com/taarifr5/petites-annonces/services"
+	"github.com/Franc067/myzannonces/handlers"
+	"github.com/Franc067/myzannonces/middleware"
+	"github.com/Franc067/myzannonces/mocks"
+	"github.com/Franc067/myzannonces/models"
 )
 
 func init() {

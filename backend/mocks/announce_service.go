@@ -7,7 +7,7 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/lib/pq"
-	"github.com/taarifr5/petites-annonces/models"
+	"github.com/Franc067/myzannonces/models"
 )
 
 // MockAnnounceService fournit les annonces en mémoire

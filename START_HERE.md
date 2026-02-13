@@ -4,7 +4,7 @@
 ## 🧪 Option 1: Mode MOCK (Recommandé pour tester - AUCUNE CONFIG)
 
 ```bash
-cd petites-annonces
+cd myzannonces
 make mock-start
 ```
 

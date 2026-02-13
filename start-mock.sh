@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Script pour lancer Petites Annonces en mode MOCK
+# Script pour lancer MyZannonces en mode MOCK
 
 set -e
 

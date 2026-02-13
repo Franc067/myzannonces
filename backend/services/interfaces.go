@@ -3,8 +3,8 @@ package services
 import (
 	"mime/multipart"
 
+	"github.com/Franc067/myzannonces/models"
 	"github.com/redis/go-redis/v9"
-	"github.com/taarifr5/petites-annonces/models"
 	"gorm.io/gorm"
 )
 

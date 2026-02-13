@@ -1,5 +1,4 @@
 package services
-package services
 
 import (
 	"fmt"
@@ -8,7 +7,7 @@ import (
 	"strconv"
 
 	"github.com/redis/go-redis/v9"
-	"github.com/taarifr5/petites-annonces/models"
+	"github.com/Franc067/myzannonces/models"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )
